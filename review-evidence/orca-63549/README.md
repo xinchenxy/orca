@@ -1,0 +1,1 @@
+Seeded React Native Web component fixture in Chromium on Linux. The production row, preview selection, Home screen tap handler and bot opener run; the host RPC and route outlet are fixture doubles. This is not native-device or full app E2E evidence. Base d9f01d8368; patch code tree 7761b9a759. The control for a Home-only preview still goes HOME_ONLY on both builds.
